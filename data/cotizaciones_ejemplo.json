@@ -1,0 +1,6 @@
+[
+  {"proveedor": "Proveedor A (Shanghai)", "incoterm": "EXW", "precio_usd": 19300, "origen": "CNSHA", "contenedor": "40HC", "capitulo_hs": 94},
+  {"proveedor": "Proveedor B (Ningbo)", "incoterm": "FOB", "precio_usd": 19600, "origen": "CNNGB", "contenedor": "40HC", "capitulo_hs": 94},
+  {"proveedor": "Proveedor C (Shanghai)", "incoterm": "CIF", "precio_usd": 22400, "origen": "CNSHA", "contenedor": "40HC", "capitulo_hs": 94},
+  {"proveedor": "Proveedor D (Manzanillo)", "incoterm": "DAP", "precio_usd": 23900, "origen": "MXZLO", "contenedor": "40HC", "capitulo_hs": 94}
+]

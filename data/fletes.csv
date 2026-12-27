@@ -1,0 +1,15 @@
+naviera,origen,destino,contenedor,flete_usd,dias_transito
+Naviera Andina,CNSHA,PECLL,20GP,1850,32
+Naviera Andina,CNSHA,PECLL,40HC,2900,32
+Pacific Line,CNSHA,PECLL,20GP,1720,36
+Pacific Line,CNSHA,PECLL,40HC,2750,36
+Oceano Azul,CNSHA,PECLL,20GP,1980,29
+Oceano Azul,CNSHA,PECLL,40HC,3150,29
+Naviera Andina,CNNGB,PECLL,20GP,1900,34
+Naviera Andina,CNNGB,PECLL,40HC,3000,34
+Pacific Line,CNNGB,PECLL,20GP,1780,38
+Pacific Line,CNNGB,PECLL,40HC,2820,38
+Naviera Andina,MXZLO,PECLL,20GP,1350,12
+Naviera Andina,MXZLO,PECLL,40HC,2100,12
+Oceano Azul,MXZLO,PECLL,20GP,1420,10
+Oceano Azul,MXZLO,PECLL,40HC,2250,10

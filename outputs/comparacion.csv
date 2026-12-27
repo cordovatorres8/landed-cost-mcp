@@ -1,0 +1,5 @@
+ranking,proveedor,incoterm,precio_usd,logistica_usd,valor_aduana_usd,ad_valorem_usd,igv_usd,ipm_usd,costo_neto_usd,desembolso_total_usd,diferencia_vs_mejor_usd
+1,Proveedor C (Shanghai),CIF,22400.0,920.0,22400.0,2464.0,3978.24,497.28,25784.0,30259.52,0.0
+2,Proveedor B (Ningbo),FOB,19600.0,3838.65,22518.65,2477.05,3999.31,499.91,25915.7,30414.93,131.7
+3,Proveedor A (Shanghai),EXW,19300.0,4520.32,22900.32,2519.04,4067.1,508.39,26339.36,30914.84,555.36
+4,Proveedor D (Manzanillo),DAP,23900.0,180.0,23160.0,2547.6,4113.22,514.15,26627.6,31254.97,843.6
